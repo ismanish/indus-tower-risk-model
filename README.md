@@ -1,3 +1,12 @@
+---
+title: Indus Tower Risk Intelligence Platform
+emoji: ⚡
+colorFrom: yellow
+colorTo: red
+sdk: docker
+app_port: 7860
+---
+
 # Indus Towers — Site Downtime Risk Intelligence Platform
 
 Predicts tower site downtime risk by analyzing IoT telemetry across the power chain (Grid → Battery → DG). Built for Indus Towers Limited, India's largest telecom tower company.
