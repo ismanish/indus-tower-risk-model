@@ -1,0 +1,53 @@
+{
+  "auc_roc": 0.9343,
+  "classification_report": {
+    "0": {
+      "precision": 0.9949494949494949,
+      "recall": 0.9949494949494949,
+      "f1-score": 0.9949494949494949,
+      "support": 198.0
+    },
+    "1": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "accuracy": 0.99,
+    "macro avg": {
+      "precision": 0.7474747474747474,
+      "recall": 0.7474747474747474,
+      "f1-score": 0.7474747474747474,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.99,
+      "recall": 0.99,
+      "f1-score": 0.99,
+      "support": 200.0
+    }
+  },
+  "feature_importance": {
+    "historical_outage_count_90d": 0.3263,
+    "dg_age_risk": 0.1869,
+    "site_load_kw": 0.1663,
+    "battery_estimated_backup_hrs": 0.0673,
+    "low_voltage_events_24h": 0.0531,
+    "battery_soc_current": 0.0468,
+    "last_dg_service_days_ago": 0.0436,
+    "grid_stability_score": 0.0309,
+    "grid_availability_hrs": 0.0259,
+    "battery_health_score": 0.0132,
+    "dg_fuel_level_pct_current": 0.0102,
+    "battery_soc_trend": 0.0085,
+    "battery_age_months": 0.0071,
+    "zone_risk_factor": 0.0052,
+    "grid_outage_frequency_24h": 0.005,
+    "dg_estimated_runtime_hrs": 0.0025,
+    "grid_availability_ratio": 0.0012,
+    "battery_temp_anomaly": 0.0,
+    "dg_maintenance_overdue": 0.0,
+    "dg_age_months": 0.0,
+    "season_factor": 0.0
+  }
+}
